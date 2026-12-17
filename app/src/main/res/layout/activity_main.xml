@@ -20,7 +20,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="声源定位系统"
+            android:text="单声源定位系统"
             android:textColor="#1A262B"
             android:textSize="15sp"
             android:textStyle="bold" />
