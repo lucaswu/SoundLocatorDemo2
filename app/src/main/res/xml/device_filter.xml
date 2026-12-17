@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- RK3506-SSL Sound Locator (VID=0x1D6B, PID=0x0104) -->
+    <usb-device vendor-id="7531" product-id="260" />
+    <!-- 通用 CDC-ACM 类设备兼容 -->
+    <usb-device class="2" subclass="2" protocol="1" />
+</resources>
+

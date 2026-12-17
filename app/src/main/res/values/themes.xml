@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SoundLocatorDemo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#E2F0F1</item>
+        <item name="android:statusBarColor">#F5FAFA</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
